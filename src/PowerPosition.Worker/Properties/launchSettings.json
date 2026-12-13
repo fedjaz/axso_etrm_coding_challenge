@@ -1,0 +1,14 @@
+﻿{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "PowerPosition.Worker": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "Development",
+        "PowerPosition__OutputDirectory": "C:\\Reports",
+        "PowerPosition__IntervalMinutes": "1"
+      }
+    }
+  }
+}
